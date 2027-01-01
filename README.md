@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/mnemodisk.png" width="128" alt="Logo MnemoDisk">
+  <img src="docs/logo-mnemodisk.png" width="128" alt="Logo MnemoDisk">
 </p>
 
 <h1 align="center">MnemoDisk</h1>
