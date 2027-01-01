@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/mnemodisk.png" width="96" alt="Logo MnemoDisk">
+  <img src="docs/mnemodisk.png" width="128" alt="Logo MnemoDisk">
 </p>
 
 <h1 align="center">MnemoDisk</h1>
@@ -22,6 +22,8 @@
     <img width="650" alt="MnemoDisk : le tableau de bord, thème sombre" src="docs/captures/tableau-de-bord.png" />
   </a>
 </p>
+
+MnemoDisk fait partie de la **clé TechFixer**, la clé de dépannage d'Ofbridge Lab. Il s'utilise aussi seul.
 
 > **Première version en préparation.** Le téléchargement sera disponible dans les [releases](https://github.com/ofbridge-lab/MnemoDisk/releases).
 
@@ -106,11 +108,15 @@ Ces fichiers peuvent contenir le nom du PC et des numéros de série : relis-les
 
 MnemoDisk est portable, sans installation.
 
-1. Télécharge le fichier `.zip` depuis les [releases](https://github.com/ofbridge-lab/MnemoDisk/releases).
-2. Décompresse **tout le dossier** sur le PC ou sur une clé.
-3. Lance `MnemoDisk.exe`.
+**Avec la clé TechFixer** : MnemoDisk en fait partie. Ouvre le menu [TechfiXhub](https://github.com/ofbridge-lab/TechFixer-HUB), catégorie **Stockage**.
 
-L'exe n'est pas signé : Windows SmartScreen peut afficher un avertissement au premier lancement. L'empreinte SHA-256 du zip est indiquée dans chaque release.
+**Téléchargement seul** :
+
+1. Télécharge `MnemoDisk_<version>_portable.exe` depuis les [releases](https://github.com/ofbridge-lab/MnemoDisk/releases).
+2. Lance-le et choisis où extraire le dossier `MnemoDisk` : sur le PC ou sur une clé.
+3. Dans ce dossier, lance `MnemoDisk.exe`.
+
+L'exe n'est pas signé : Windows SmartScreen peut afficher un avertissement au premier lancement. L'empreinte SHA-256 du fichier est indiquée dans chaque release.
 
 ---
 

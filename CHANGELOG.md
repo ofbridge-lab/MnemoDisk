@@ -11,3 +11,4 @@ Première version publique.
 - Effacement Rapide et Écrasement ; Sanitize en détection seule.
 - Rapport HTML client ou technicien.
 - Thèmes clair et sombre.
+- Fichier auto-extractible, sans installation ; inclus dans la clé TechFixer.

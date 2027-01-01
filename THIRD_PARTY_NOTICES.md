@@ -12,6 +12,7 @@ Les textes complets des licences sont livrés avec MnemoDisk, dans le dossier `l
 | [Bibliothèques .NET](https://github.com/dotnet/maintenance-packages) (Memory, Buffers, Vectors, Unsafe) | — | Dépendances | MIT |
 | [Lexend](https://github.com/googlefonts/lexend) | — | Police de l'interface | SIL OFL 1.1 |
 | [Phosphor Icons](https://github.com/phosphor-icons/core) | — | Icônes | MIT |
+| [7-Zip](https://www.7-zip.org) | 26.07 | Module du fichier auto-extractible, icône changée | GNU LGPL |
 
 DiskInfoToolkit et BlackSharp.Core sont livrés sans modification. Leur code source, exigé par la MPL 2.0, est disponible ici :
 
