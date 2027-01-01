@@ -1,0 +1,11 @@
+# Dépôt public SANS code source : tout est ignoré, sauf les fichiers listés ici.
+*
+!.gitignore
+!README.md
+!CHANGELOG.md
+!LICENSE.md
+!THIRD_PARTY_NOTICES.md
+!docs/
+!docs/*.png
+!docs/captures/
+!docs/captures/*.png
